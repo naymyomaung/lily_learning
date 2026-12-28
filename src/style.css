@@ -277,6 +277,7 @@ a { color: inherit; text-decoration: none; }
 
 .lesson-dialog { width: min(100%, 570px); padding: 28px; }
 .classroom-dialog { width: min(100%, 980px); padding: 26px; }
+.unit-exam-dialog { width: min(100%, 650px); }
 .lesson-topline { padding-right: 40px; display: flex; align-items: center; gap: 12px; }
 .lesson-day-tag, .lesson-duration { display: inline-flex; align-items: center; gap: 6px; font-size: 9px; font-weight: 700; }
 .lesson-day-tag { color: #6848bd; letter-spacing: .1em; }
@@ -335,7 +336,10 @@ a { color: inherit; text-decoration: none; }
 .lesson-example > span { color: #8b6dce; font-size: 8px; font-weight: 740; letter-spacing: .12em; }
 .lesson-example p { margin: 7px 0 4px; color: #403d52; font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.5; }
 .lesson-example small { color: #898697; font-size: 9px; }
+.video-watch-hint { margin: 12px 0 0; padding: 9px 11px; border: 1px solid #f0dce6; border-radius: 8px; background: #fff5f9; color: #a14b73; font-size: 10px; line-height: 1.5; }
 .quiz-form { margin-top: 18px; }
+.unit-exam-form { display: grid; gap: 15px; }
+.unit-exam-form fieldset + fieldset { padding-top: 13px; border-top: 1px solid #f0e8ed; }
 .quiz-form fieldset { padding: 0; border: 0; }
 .quiz-form legend { margin-bottom: 10px; display: flex; flex-direction: column; gap: 5px; color: #39364c; font-size: 12px; font-weight: 690; }
 .quiz-form legend span { color: #8b6dce; font-size: 8px; font-weight: 740; letter-spacing: .12em; }
