@@ -1,0 +1,87 @@
+::selection { background: #ffd8e9; color: #63304a; }
+.site-header { border-bottom-color: #f3e2e9; }
+.top-nav-link:hover, .top-nav-link.active { color: #a33b6c; background: #fff0f6; }
+.profile-avatar { background: #ffeaf3; color: #a83d70; }
+.hero h1 span, .section-heading h2 span { color: var(--pink); }
+.eyebrow, .section-eyebrow { color: #b64b7e; }
+.eyebrow svg, .note-spark { color: #df70a3; }
+.art-note { border-color: #f3dbe6; background: #fff5f9; color: #8e6178; }
+.art-note b { color: #57364a; }
+.floating-badge { border-color: #f0dfe7; color: #725264; }
+.floating-badge > span { background: #fff0f6; color: #cf5c94; }
+.overview-card { border-color: #f1e5eb; box-shadow: 0 3px 10px #75465b08; }
+.purple-icon { color: #c34e86; background: #ffedf5; }
+.level-tag { background: #fff0f6; color: #a35a7a; }
+.progress-copy > span { color: #bd4d83; }
+.progress-track { background: #f8eaf0; }
+.progress-track span { background: linear-gradient(90deg, #df6da2, #f3a2c5); }
+.today-banner { background: linear-gradient(108deg, #e56c9f 0%, #c74882 100%); box-shadow: 0 8px 20px #c748822d; }
+.banner-icon { color: #ffe4f0; }
+.banner-copy > span { color: #ffe2ee; }
+.banner-copy > small { color: #ffedf5; }
+.banner-button { background: #fff0f6; color: #963a68; }
+.banner-button:hover { background: #ffe2ef; }
+.eyebrow-dash { background: #e48ab2; }
+.view-switch { border-color: #f0e0e8; }
+.view-switch button.selected { background: #ffedf5; color: #ad3f73; }
+.map-experience { border-color: #f0dfe7; box-shadow: 0 4px 16px #7f4a610c; }
+.map-toolbar { border-bottom-color: #f1e2e9; }
+.map-guide { color: #b64b7e; }
+.map-guide > svg { background: #fff0f6; }
+.map-guide strong { color: #59404e; }
+.map-guide small { color: #987e8b; }
+.map-roadmap { background-color: #fff5f9; background-image: repeating-radial-gradient(ellipse at 14% 12%, transparent 0 24px, #f4e1e9 25px 26px, transparent 27px 42px), repeating-radial-gradient(ellipse at 88% 68%, transparent 0 29px, #f3e0e8 30px 31px, transparent 32px 48px), linear-gradient(145deg, #fff8fb, #fff1f6); }
+.map-roadmap::before { background: radial-gradient(ellipse at 15% 19%, #fce6efb0 0 11%, transparent 11.2%), radial-gradient(ellipse at 85% 47%, #fbe7efb0 0 13%, transparent 13.2%), radial-gradient(ellipse at 16% 78%, #fbe7efb0 0 10%, transparent 10.2%); }
+.road-start > span { border-color: #f1dce6; color: #b64b7e; }
+.map-legend .legend-current { background: #df6298; box-shadow: 0 0 0 1px #df6298; }
+.chapter-ribbon { border-color: #c64b83; background: linear-gradient(110deg, #e66fa4 0%, #c64b83 100%); box-shadow: 0 8px 18px #c64b832c; }
+.chapter-ribbon-copy > span { color: #ffe0ed; }
+.chapter-ribbon-copy > span i { background: #f4b6d1; }
+.chapter-ribbon-icon { color: #fff0f6; }
+.trail-line { stroke: #e889b4; }
+.route-day-meta span:first-child { color: #b94c80; }
+.route-current .route-stop, .route-ready .route-stop { background: #d95791; }
+.route-current .route-stop { box-shadow: 0 0 0 5px #f8d6e5, 0 3px 10px #aa487641; }
+.route-current .route-day-card { border-color: #e7a9c5; box-shadow: 0 4px 13px #a94a7118; }
+.route-current .route-day-meta > span:last-child { color: #ae3f73; }
+.route-current .route-day-card > strong { color: #873357; }
+.route-day:hover .route-day-card { border-color: #e9bdd0; box-shadow: 0 6px 14px #a94a7118; }
+.road-finish { border-color: #f0dfe7; background: #fffafd; }
+.road-finish > strong { color: #765163; }
+.map-bottom-note > svg { color: #d66b9d; }
+.unit-card { border-color: #f0e2e9; box-shadow: 0 3px 8px #75465b08; }
+.unit-heading:hover, .day-row:hover { background: #fff8fb; }
+.unit-number { border-color: #f1dce6; background: #fff0f6; color: #bd4d83; }
+.unit-kicker i { background: #e7bdce; }
+.day-current .day-marker { border-color: #d95791; background: #d95791; box-shadow: 0 0 0 4px #ffedf5; }
+.day-current .day-title { color: #a13d6d; }
+.status-current { background: #ffedf5; color: #a33b6c; }
+.path-footnote svg, .site-footer > button svg { color: #d66b9d; }
+.toast-message { border-color: #f1dfe8; color: #68465a; }
+.toast-message > svg { color: #d66b9d; }
+.dialog-backdrop { background: #392332a8; }
+.dialog-card { border-color: #f0dfe7; box-shadow: 0 20px 60px #3e1e3038; }
+.dialog-close:hover { background: #fff0f6; color: #a33b6c; }
+.dialog-kicker, .dialog-card > h2 em, .leaderboard-dialog h2 em { color: #c34e86; }
+.lesson-day-tag, .lesson-example > span, .quiz-form legend span { color: #b84b80; }
+.class-clip-info > div > span, .playlist-outline > span { color: #bc4c82; }
+.class-clip-info > a { border-color: #f0dfe8; color: #a34873; }
+.class-clip-info > a:hover, .mark-watched-button:hover { border-color: #e8b3cc; background: #fff5f9; }
+.video-poster-play { background: #f48cb7; color: #7f3158; }
+.video-poster-caption b { color: #ffe3ee; }
+.mark-watched-button { color: #9e426f; }
+.playlist-heading { border-bottom-color: #f1e3ea; background: #fff7fa; }
+.playlist-heading > span, .playlist-clip-active .playlist-clip-copy strong, .playlist-playing { color: #b3487a; }
+.playlist-clip-active { background: #fff0f6; }
+.playlist-clip-active .playlist-clip-number { border-color: #efc2d7; color: #ac3f72; }
+.playlist-outline { border-top-color: #f1e3ea; background: #fffafd; }
+.lesson-example { border-color: #f0e2e9; background: #fff8fb; }
+.quiz-option:hover, .option-selected { border-color: #e5a4c1; background: #fff5f9; }
+.option-selected .radio-mark { border-color: #d95791; background: #d95791; }
+.leaderboard-icon { background: #fff0f6; color: #d16b9d; }
+.leaderboard-dialog > p strong, .learner-score > strong { color: #ae3f73; }
+.profile-form input:focus, .profile-form select:focus { border-color: #e397b8; }
+.form-switch { color: #ad4276; }
+.form-switch:hover { color: #8e2f5f; }
+.primary-button:disabled { background: #d4b1c1; }
+.video-poster { background: linear-gradient(135deg, #6e3a56, #c85d8f 56%, #a64f73); }

@@ -1,0 +1,135 @@
+@media (max-width: 900px) {
+  .site-header { padding-inline: 24px; }
+  .content-width { width: min(100% - 48px, 750px); }
+  .hero { grid-template-columns: 1fr .8fr; gap: 14px; }
+  .hero h1 { font-size: 39px; }
+  .hero-art { min-height: 250px; }
+  .art-note { right: -3px; }
+  .floating-badge { right: -2px; bottom: -2px; }
+  .overview { grid-template-columns: 1.2fr 1fr; }
+  .streak-card { grid-column: 2; min-height: 92px; }
+  .progress-card { grid-row: span 2; }
+}
+
+@media (max-width: 640px) {
+  html, body { min-width: 320px; }
+  .site-header { height: 62px; padding-inline: 18px; }
+  .brand-name { font-size: 16px; }
+  .brand-mark { width: 29px; height: 29px; }
+  .account-actions { display: none; }
+  .mobile-menu-button { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid #eeecf3; border-radius: 9px; background: #fff; color: #5f527f; cursor: pointer; }
+  .top-nav { height: auto; padding: 9px; display: none; flex-direction: column; align-items: stretch; gap: 3px; position: absolute; top: 55px; right: 14px; z-index: 7; width: min(240px, calc(100vw - 28px)); border: 1px solid #ebe8f1; border-radius: 12px; background: #fff; box-shadow: 0 12px 35px #29213d24; }
+  .top-nav-open { display: flex; }
+  .top-nav-link { min-height: 40px; justify-content: flex-start; }
+  .mobile-account-actions { padding-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 9px; border-top: 1px solid #f0eef4; }
+  .mobile-account-actions .login-button { flex: 1; text-align: center; }
+  .mobile-account-actions .signup-button { flex: 1; }
+  .mobile-scrim { display: block; position: fixed; inset: 62px 0 0; z-index: 3; border: 0; background: #2820391c; }
+  .content-width { width: calc(100% - 36px); }
+  .hero { padding-block: 38px 27px; grid-template-columns: 1fr; gap: 7px; }
+  .hero h1 { margin-top: 14px; font-size: clamp(34px, 9vw, 43px); letter-spacing: -1.8px; }
+  .hero-description { max-width: 500px; font-size: 12px; }
+  .hero-actions { margin-top: 19px; flex-wrap: wrap; gap: 12px; }
+  .hero-highlights { margin-top: 19px; gap: 9px 13px; font-size: 9px; }
+  .hero-art { min-height: 240px; margin: 5px 0 0; }
+  .code-window { width: min(355px, calc(100% - 25px)); }
+  .art-note { top: 0; right: 0; }
+  .floating-badge { right: -4px; bottom: -2px; }
+  .overview { margin-bottom: 16px; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .overview-card { min-height: 115px; padding: 12px; }
+  .progress-card { grid-column: 1 / -1; grid-row: auto; min-height: 115px; }
+  .streak-card { grid-column: auto; min-height: 110px; }
+  .stat-card { gap: 8px; }
+  .overview-icon { width: 30px; height: 30px; border-radius: 9px; }
+  .overview-label { font-size: 8px; }
+  .stat-content { gap: 7px; }
+  .stat-content strong { font-size: 19px; }
+  .stat-hint { font-size: 8px; }
+  .today-banner { min-height: 105px; margin-bottom: 34px; padding: 13px; align-items: flex-start; gap: 10px; }
+  .banner-icon { width: 35px; height: 35px; border-radius: 9px; }
+  .banner-icon svg { width: 18px; }
+  .banner-copy { padding-top: 2px; gap: 5px; }
+  .banner-copy > span { font-size: 8px; }
+  .banner-copy > strong { font-size: 11px; line-height: 1.5; }
+  .banner-copy > small { font-size: 8px; line-height: 1.4; }
+  .banner-copy > small svg { width: 12px; flex: 0 0 auto; }
+  .banner-button { padding: 9px; position: absolute; right: 12px; bottom: 11px; gap: 5px; font-size: 9px; }
+  .banner-button svg { width: 13px; }
+  .banner-copy { padding-bottom: 27px; }
+  .section-heading { margin-bottom: 13px; align-items: flex-end; gap: 8px; }
+  .section-heading h2 { font-size: 21px; letter-spacing: -.6px; }
+  .section-description { max-width: 260px; font-size: 9px; }
+  .view-switch { flex: 0 0 auto; }
+  .view-switch button { min-width: 43px; padding: 7px 6px; gap: 4px; font-size: 9px; }
+  .view-switch button svg { width: 13px; }
+  .map-experience { border-radius: 12px; }
+  .map-toolbar { min-height: 75px; padding: 10px; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .map-guide > svg { width: 29px; height: 29px; }
+  .map-guide strong { font-size: 10px; }
+  .map-guide small { font-size: 8px; }
+  .map-legend { justify-content: flex-start; gap: 10px; font-size: 8px; }
+  .map-roadmap { padding: 12px 6px 20px; }
+  .road-start { height: 49px; }
+  .road-start > span { padding: 6px 9px; font-size: 7px; }
+  .map-chapter { margin-bottom: 9px; }
+  .chapter-ribbon { width: 96%; min-height: 69px; padding: 10px; gap: 8px; border-radius: 12px; }
+  .chapter-ribbon-icon { width: 31px; height: 31px; border-radius: 9px; }
+  .chapter-ribbon-icon svg { width: 15px; }
+  .chapter-ribbon-copy { gap: 2px; }
+  .chapter-ribbon-copy > span { gap: 5px; font-size: 7px; }
+  .chapter-ribbon-copy > strong { font-size: 11px; }
+  .chapter-ribbon-copy > small { font-size: 7px; }
+  .chapter-progress { min-width: 40px; padding: 6px; font-size: 8px; }
+  .route-day { height: 96px; min-height: 96px; padding: 6px 1px; }
+  .route-day-card { min-height: 68px; padding: 7px 6px; border-radius: 8px; }
+  .route-day-meta { flex-direction: column; align-items: flex-start; gap: 2px; font-size: 6px; }
+  .route-left .route-day-meta { align-items: flex-end; }
+  .route-day-card > strong { font-size: 9px; line-height: 1.35; }
+  .route-day-card > small { font-size: 7px; }
+  .route-stop { width: 35px; height: 35px; border-width: 3px; }
+  .route-current .route-stop { width: 43px; height: 43px; border-width: 4px; }
+  .road-finish { width: 96%; min-height: 65px; margin-top: 6px; }
+  .road-finish > strong { font-size: 9px; }
+  .road-finish > small { font-size: 6px; }
+  .map-bottom-note { align-items: flex-start; font-size: 8px; line-height: 1.5; }
+  .map-day-count { padding-top: 2px; font-size: 7px; }
+  .unit-list { gap: 8px; }
+  .unit-heading { min-height: 70px; padding: 10px; gap: 9px; }
+  .unit-number { width: 30px; height: 30px; border-radius: 8px; font-size: 10px; }
+  .unit-heading-copy { gap: 2px; }
+  .unit-kicker { font-size: 7px; }
+  .unit-heading-copy strong { font-size: 11px; }
+  .unit-description { font-size: 8px; }
+  .unit-progress { display: none; }
+  .unit-chevron { width: 16px; }
+  .day-list { padding: 1px 9px 9px 15px; }
+  .day-row { min-height: 58px; padding-right: 3px; gap: 8px; }
+  .day-marker { width: 23px; height: 23px; }
+  .day-row:not(:last-child) .day-marker::after { top: 22px; left: 10px; height: 29px; }
+  .day-title { font-size: 9px; }
+  .day-status { max-width: 85px; padding: 5px 6px; overflow: hidden; font-size: 7px; text-overflow: ellipsis; }
+  .day-arrow { width: 14px; }
+  .path-footnote { align-items: flex-start; justify-content: flex-start; font-size: 9px; line-height: 1.6; }
+  .path-footnote svg { flex: 0 0 auto; }
+  .site-footer { min-height: 62px; gap: 8px; }
+  .site-footer > span { display: none; }
+  .site-footer > button { font-size: 9px; }
+  .dialog-backdrop { padding: 12px; }
+  .dialog-card { max-height: 92vh; padding: 25px 21px 21px; border-radius: 14px; }
+  .dialog-card > h2 { font-size: 27px; }
+  .lesson-dialog { padding: 24px 18px 18px; }
+  .lesson-dialog > h2 { font-size: 19px; }
+  .classroom-dialog { max-height: 94vh; padding: 23px 16px 17px; }
+  .classroom-dialog > h2 { padding-right: 25px; font-size: 18px; }
+  .classroom-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .playlist-clips { max-height: 210px; }
+  .playlist-clip { min-height: 46px; }
+  .class-clip-info > a { padding: 7px; font-size: 7px; }
+  .lesson-actions { align-items: flex-start; flex-direction: column; gap: 9px; }
+  .toast-message { right: 12px; bottom: 12px; font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
